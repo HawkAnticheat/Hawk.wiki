@@ -5,5 +5,5 @@ Welcome to the Hawk Anticheat wiki!
 * Permissions
 * Checks
 * Other modules
-* * Automatic Command Executor
-* * Mouse Recording
+  * Automatic Command Executor
+  * Mouse Recording
