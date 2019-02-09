@@ -4,5 +4,6 @@ Welcome to the Hawk Anticheat wiki!
 * Commands
 * Permissions
 * Checks
-* Automatic Command Executor
-* Mouse Recording
+* Other modules
+* * Automatic Command Executor
+* * Mouse Recording
