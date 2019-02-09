@@ -1,6 +1,6 @@
-Welcome to the Hawk Anticheat wiki!
+# Welcome to the Hawk Anticheat wiki!
 
-* Table of Contents:
+## Table of Contents:
 * Commands
 * Permissions
 * Checks
