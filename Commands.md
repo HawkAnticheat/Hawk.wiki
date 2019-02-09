@@ -1,7 +1,7 @@
 # Main command
 The main command is `/hawk`, which is accessible by console or by players with the permission node `hawk.cmd`. This command, when executed, will display some of the available arguments and their syntax. Use `/hawk help <page number>` to browse through arguments.
 
-Players who don't have the permission node will instead see a fake "unknown command" message, which can be edited via the `messages.yml` file.
+Players who don't have the permission node will instead see a fake "unknown command" message which can be edited via the `messages.yml` file.
 
 ## Arguments
 Each argument has its own permission. The pattern is as follows: `hawk.cmd.<argument>`
