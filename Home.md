@@ -9,8 +9,8 @@
   * Movement
 * Other modules
   * Automatic Command Executor
-  * Mouse Recording
-  * Lag Compensation
+  * Mouse Recorder
+  * Lag Compensator
   * Ban Manager
   * Mute Manager
   * GUI
