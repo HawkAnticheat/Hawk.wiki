@@ -15,7 +15,7 @@
   * Mute Manager
   * GUI
   * MySQL
-* Developers
+* For Developers
   * HawkPlayer
   * How the Checking System Works
   * Implementing Your Own Check
