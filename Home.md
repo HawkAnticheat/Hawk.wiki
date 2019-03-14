@@ -7,7 +7,7 @@
   * Combat
   * Interaction
   * Movement
-* Other modules
+* Other Modules
   * Automatic Command Executor
   * Mouse Recorder
   * Lag Compensator
@@ -15,3 +15,9 @@
   * Mute Manager
   * GUI
   * MySQL
+* Developers
+  * HawkPlayer
+  * How the Checking System Works
+  * Implementing Your Own Check
+  * Hawk's Internal Events
+  * Hawk's Bukkit Events
