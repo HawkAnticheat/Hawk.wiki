@@ -17,7 +17,7 @@
   * MySQL
 * For Developers
   * HawkPlayer
-  * How the Checking System Works
-  * Implementing Your Own Check
   * Hawk's Internal Events
   * Hawk's Bukkit Events
+  * How the Checking System Works
+  * Implementing Your Own Check
