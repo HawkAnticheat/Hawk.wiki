@@ -21,3 +21,4 @@
   * Hawk's Bukkit Events
   * How the Checking System Works
   * Implementing Your Own Check
+  * Updating Hawk
