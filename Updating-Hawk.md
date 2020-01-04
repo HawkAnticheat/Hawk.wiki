@@ -3,9 +3,11 @@ Written by Islandscout, January 4, 2020
 For developers who wish to update Hawk or make it compatible with other Minecraft versions, unfortunately there is no easy way to accomplish this. Hawk's framework is strictly designed and optimized for Minecraft 1.7 and 1.8. Attempting to run Hawk on another server version will result in errors, and attempting to check players who don't run Minecraft 1.7 or 1.8 may falsely trigger the anticheat.
 
 # What has changed
+NMS has changed. Because Hawk depends on Minecraft's internal server code, you will deal with a handful of compilation errors if you try compiling it against a different server version.
+
 As far as I know, since 1.9, "player packets" (a.k.a. C03PacketPlayer or PacketPlayInFlying packets) have been renamed and no longer send every client tick. This packet is essential for keeping track of client ticking times and is used as a time reference to check for autoclicker and fastbreak cheats. Players on 1.9+ will falsely flag for these checks. Additionally, it is used by the TickRate check (a timer check) to ensure that players cannot speed up their game clock speed in attempt to move faster, use items faster, etc.
 
-I believe that since 1.9, the order of some events has been swapped. For instance, when attacking an entity, the swing animation packet is sent after the entity interaction packet. This obviously flags packet-order checks in Hawk.
+I believe that since 1.9, the order of some events has been swapped. For instance, now when attacking an entity, the swing animation packet is sent after the entity interaction packet. This obviously flags packet-order checks in Hawk.
 
 I've heard that some motion logic (the slight nuances, such as holding off position packets until the player has moved at least 0.03 blocks) has changed in the newer versions. As Hawk's movement checks become more strict, there is a greater risk that 1.9+ players will trigger the anticheat simply by moving.
 
