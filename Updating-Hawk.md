@@ -1,7 +1,7 @@
 For developers who wish to update Hawk or make it compatible with other Minecraft versions, unfortunately there is no easy way to accomplish this. Hawk's framework is strictly designed and optimized for Minecraft 1.7 and 1.8. Attempting to run Hawk on another server version will result in errors, and attempting to check players who don't run Minecraft 1.7 or 1.8 may falsely trigger the anticheat.
 
 # What has changed
-As far as I know, since 1.9, "player packets" (a.k.a. C03PacketPlayer or PacketPlayInFlying packets) have been renamed and no longer send every client tick. This packet is essential for keeping track of client ticking times and is used as a time reference to check for autoclicker and fastbreak cheats. Players on 1.9+ will falsely flag for these checks. Additionally it is used for the TickRate check (a timer check) to ensure that players cannot speed up their game clock speed in attempt to move faster, use items faster, etc.
+As far as I know, since 1.9, "player packets" (a.k.a. C03PacketPlayer or PacketPlayInFlying packets) have been renamed and no longer send every client tick. This packet is essential for keeping track of client ticking times and is used as a time reference to check for autoclicker and fastbreak cheats. Players on 1.9+ will falsely flag for these checks. Additionally, it is used for the TickRate check (a timer check) to ensure that players cannot speed up their game clock speed in attempt to move faster, use items faster, etc.
 
 I believe that since 1.9, the order of some events have been swapped. For instance, when attacking an entity, the swing animation packet is sent after the entity interaction packet. This obviously flags packet-order checks in Hawk.
 
