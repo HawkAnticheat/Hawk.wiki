@@ -5,9 +5,9 @@ For developers who wish to update Hawk or make it compatible with other Minecraf
 # What has changed
 NMS (code in net.minecraft.server) has changed. Because Hawk depends on Minecraft's internal server code, you will deal with a handful of compilation errors if you try compiling it against a different server version.
 
-As far as I know, since 1.9, "player packets" (a.k.a. C03PacketPlayer or PacketPlayInFlying packets) have been renamed and no longer send every client tick. This packet is essential for keeping track of client ticking times and is used as a time reference to check for autoclicker and fastbreak cheats. Players on 1.9+ will falsely flag for these checks. Additionally, it is used by the TickRate check (a timer check) to ensure that players cannot speed up their game clock speed in attempt to move faster, use items faster, etc.
+As far as I know, since 1.9, "player packets" (a.k.a. C03PacketPlayer or PacketPlayInFlying packets) have been renamed and are no longer sent every client tick. This packet is essential for keeping track of client ticking times and is used as a time reference to check for autoclicker and fastbreak cheats. Players on 1.9+ will falsely flag for these checks. Additionally, it is used by the TickRate check (a timer check) to ensure that players are not speeding up their game clock in attempt to move faster, use items faster, etc.
 
-I believe that since 1.9, the order of some events has been swapped. For instance, now when attacking an entity, the swing animation packet is sent after the entity interaction packet. This obviously flags packet-order checks in Hawk.
+I believe that since 1.9, the order of some events in the tick stack has been swapped. For instance, now when attacking an entity, the swing animation packet is sent after the entity interaction packet. This obviously flags packet-order checks in Hawk.
 
 I've heard that some motion logic (the slight nuances, such as holding off position packets until the player has moved at least 0.03 blocks) has changed in the newer versions. As Hawk's movement checks become more strict, there is a greater risk that 1.9+ players will trigger the anticheat simply by moving.
 
