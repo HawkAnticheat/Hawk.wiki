@@ -13,7 +13,7 @@ Have fun with client-sided vehicle movement, elytras, sneaking, swimming, and co
 
 # What needs to be known about Hawk in the case of updating
 At this point, the entire anticheat should be rewritten from scratch. However, persistent individuals might find the following information helpful:
-* Player information is stored and ticked in the player profile class `me.islandscout.hawk.HawkPlayer`.
+* Player information is stored and ticked by flying packets in the player profile class `me.islandscout.hawk.HawkPlayer`.
 * The actual packet interception code is located in the implemented classes in `me.islandscout.hawk.module.listener`. The number at the end corresponds to the major version of Minecraft.
 * Packet processing and dispatching to checks is done in `me.islandscout.hawk.module.PacketHandler` in the processIn(Object, Player) method. Packets are converted to Hawk events `me.islandscout.hawk.event.Event`. Their preProcess() is called, then they are dispatched to checks, and then their postProcess() is called. Finally, the method returns whether the event wasn't cancelled. The boolean that it returns is used to handle packet dropping.
 * There are many places in the source code which call Hawk#getServerVersion() and check whether it's 7 or 8 (for 1.7.X and 1.8.X, respectively). The anticheat will behave unexpectedly (eg: shutdowns, bypasses, falses) if you run it on other versions. You will need to make changes accordingly.
