@@ -10,7 +10,7 @@ As far as I know, in versions **1.9 to 1.15.2**, "player packets" (a.k.a. C03Pac
 
 I believe that since **1.9**, the order of some events in the tick stack has been swapped. For instance, now when attacking an entity, the swing animation packet is sent after the entity interaction packet. This obviously flags packet-order checks in Hawk.
 
-I've heard that some motion logic (the slight nuances, such as holding off position packets until the player has moved at least 0.03 blocks) has changed in the newer versions. As Hawk's movement checks become more strict, there is a greater risk that **1.9+** players will trigger the anticheat simply by moving.
+I've heard that some motion logic (the slight nuances, such as holding off position packets until the player has moved at least 0.03 blocks or 20 ticks have passed) has changed in the newer versions. As Hawk's movement checks become more strict, there is a greater risk that **1.9+** players will trigger the anticheat simply by moving.
 
 Have fun with client-sided vehicle movement, elytras, sneaking, swimming, and combat mechanics. If you can find the movement code for these entities in NMS, I suggest creating dummy instances of these entities, ticking their movement along with the player, and then checking for any position discrepancies.
 
