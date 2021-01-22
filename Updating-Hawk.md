@@ -3,7 +3,7 @@ For developers who wish to update Hawk or make it compatible with other Minecraf
 # NOTE
 Do not contact me for support for a modified version of Hawk. I will not help you. Think of "WARRANTY VOID IF SEAL BROKEN"
 
-# What has changed
+# What has changed throughout the versions
 NMS (code in net.minecraft.server) has changed. Because Hawk depends on Minecraft's internal server code, you will deal with a handful of compilation errors if you try compiling it against a different server version.
 
 As far as I know, in versions **1.9 to 1.15.2**, "player packets" (a.k.a. C03PacketPlayer or PacketPlayInFlying packets) have been renamed and are no longer sent every client tick. The purpose of these packets in general is to update the position of the player, so it might have been renamed to something synonymous with movement or position. However, this packet is essential for keeping track of client ticking times and is used as a time reference to check for autoclicker and fastbreak cheats. Players on **1.9-1.15.2** will falsely flag for these checks while they are standing still because their actions won't be separated by these time markers. Additionally, it is used by the TickRate check (a timer check) to ensure that players are not speeding up their game clock in attempt to move faster, use items faster, etc. Fortunately, I've heard that **1.16** reverted the behavior so that it sends on every client tick.
