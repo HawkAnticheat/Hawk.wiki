@@ -1,4 +1,4 @@
-For developers who wish to update Hawk or make it compatible with other Minecraft versions, unfortunately there is no easy way to accomplish this. Hawk's framework is strictly designed and optimized for Minecraft 1.7 and 1.8. Attempting to run Hawk on another server version will result in errors, and attempting to check players who don't run Minecraft 1.7 or 1.8 may falsely trigger the anticheat.
+For developers who wish to update Hawk or make it compatible with other Minecraft versions, unfortunately there is no easy way to accomplish this. Hawk's framework is strictly designed for Minecraft 1.7 and 1.8. Attempting to run Hawk on another server version will result in errors, and attempting to check players who don't run Minecraft 1.7 or 1.8 may falsely trigger the anticheat.
 
 # NOTE
 Do not contact me for support for a modified version of Hawk. I will not help you. Think of "WARRANTY VOID IF SEAL BROKEN"
