@@ -1,4 +1,4 @@
-For developers who wish to update Hawk or make it compatible with other Minecraft versions, unfortunately there is no easy way to accomplish this. Hawk's framework is strictly designed for Minecraft 1.7 and 1.8. Attempting to run Hawk on another server version will result in errors, and attempting to check players who don't run Minecraft 1.7 or 1.8 may falsely trigger the anticheat.
+For developers who wish to update Hawk or make it compatible with other Minecraft versions, there is, unfortunately, no easy way to accomplish this. Hawk's framework is strictly designed for Minecraft 1.7 and 1.8. Attempting to run Hawk on another server version will result in errors, and attempting to check players who don't run Minecraft 1.7 or 1.8 may falsely trigger the anticheat.
 
 # NOTE
 Do not contact me for support for a modified version of Hawk. I will not help you. Think of "WARRANTY VOID IF SEAL BROKEN"
@@ -12,7 +12,7 @@ I believe that since **1.9**, the order of some events in the tick stack has bee
 
 I've heard that some motion logic (the slight nuances, such as holding off position packets until the player has moved at least 0.03 blocks or 20 ticks have passed) has changed in the newer versions. As Hawk's movement checks become more strict, there is a greater risk that **1.9+** players will trigger the anticheat simply by moving.
 
-Have fun with client-sided vehicle movement, elytras, sneaking, swimming, and combat mechanics. If you can find the movement code for these entities in the client, I suggest creating dummy instances of these entities, ticking their movement along with the player by simulating every "WASD" key combination, and then checking for any position discrepancies. (This is a relatively new anticheat design called "prediction")
+Have fun with client-sided vehicle movement, elytras, sneaking, swimming, and combat mechanics. If you can find the movement code for these entities in the client, I suggest creating dummy instances of these entities, ticking their movement along with the player by simulating every "WASD" key combination, and then checking for any position discrepancies. (As of 2021, this is a relatively new anticheat design called "prediction")
 
 # What needs to be known about Hawk in the case of updating
 At this point, the entire anticheat should be rewritten from scratch. However, persistent individuals might find the following information helpful:
